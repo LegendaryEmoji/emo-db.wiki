@@ -1,4 +1,4 @@
-**fetch(Key): Fetch Data From Database.json File**
+**Fetch Data From Database.json File**
 
 #### Parameters
 Key - String
