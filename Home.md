@@ -4,7 +4,7 @@ Welcome To **emo-db** Wiki!
 
 - In Your Right Side, You Will See All Functions Of **emo-db**
 - Click & You Will Get All Information
-- Join [Support Server](https://discord.gg/umMpnqS) For Help Or Other Stuff (Complains, Etc)
+- Join [Discord Server](https://discord.gg/c39gWkYDk5) For Help Or Other Stuff (Complains, Etc)
 
 ### Credits
 
